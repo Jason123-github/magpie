@@ -29,6 +29,7 @@ var noLibrary = map[string]string{
 	"muse":              "not looked at (#5897)",
 	"empryo":            "not looked at (#5897)",
 	"oi":                "not looked at (#5897)",
+	"openhands":         "not looked at (#5897)",
 	"nanobot":           "not looked at (#5897)",
 	"ante":              "not looked at (#5897)",
 	"astrbot":           "not looked at (#5897)",

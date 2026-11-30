@@ -47,6 +47,10 @@ func TestAgentOf(t *testing.T) {
 		// oi's transport.zig; a name it begins isn't its
 		"oi/0.1.3": "oi",
 		"oink/2.0": "oink",
+		// OpenHands' LLM calls carry the User-Agent magpie writes into its
+		// extra_headers: LiteLLM's own names it nothing
+		"OpenHands":                     "openhands",
+		"OpenHands Agent Canvas/1.47.0": "openhands",
 	}
 	for ua, want := range cases {
 		if got := usage.AgentOf(ua); got != want {
